@@ -62,7 +62,7 @@ A digital business card platform designed to make professional networking more c
 
 I'm interested in technology, product development, entrepreneurship, and meaningful collaborations.
 
-- [LinkedIn](https://linkedin.com/in/inuvalogic)
+- [LinkedIn](https://linkedin.com/in/wisnuhafid)
 - [Personal Website](https://wisnuhafid.com)
 
 ---
