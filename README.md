@@ -6,7 +6,7 @@ Building meaningful digital products through technology, engineering, and busine
 
 [WebHade](https://webhadecreative.com) ·
 [BisnisCard](https://bisniscard.com) ·
-[LinkedIn](https://linkedin.com/in/inuvalogic) ·
+[LinkedIn](https://linkedin.com/in/wisnuhafid) ·
 [Personal Website](https://wisnuhafid.com)
 
 ---
